@@ -78,8 +78,6 @@ class apb_driver extends uvm_driver #(apb_transfer);
 	endtask
 
 	task idle();
-		@(negedge vif.pclk);
-
 		vif.drv_cb.psel    <= 1'b0;
 		vif.drv_cb.penable <= 1'b0;
 		vif.drv_cb.pwrite  <= 1'b0;
@@ -88,7 +86,7 @@ class apb_driver extends uvm_driver #(apb_transfer);
 	endtask
 
 	task setup();
-		@(negedge vif.pclk);
+		@(vif.drv_cb);
 
 		vif.drv_cb.psel    <= 1'b1;
 		vif.drv_cb.penable <= 1'b0;
@@ -103,11 +101,11 @@ class apb_driver extends uvm_driver #(apb_transfer);
 	task access(ref int timeout_cycles);
 
 		// Enter ACCESS phase
-		@(negedge vif.pclk);
+		@(vif.drv_cb);
 		vif.drv_cb.penable <= 1'b1;
 
 		forever begin
-			@(posedge vif.pclk);
+			@(vif.drv_cb);
 
 			if (vif.drv_cb.pready === 1'b1) begin
 
