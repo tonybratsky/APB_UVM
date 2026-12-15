@@ -26,7 +26,17 @@
 			<locationURI>virtual:/virtual</locationURI>
 		</link>
 		<link>
+			<name>DVT Auto-Linked/F᎓</name>
+			<type>2</type>
+			<locationURI>virtual:/virtual</locationURI>
+		</link>
+		<link>
 			<name>DVT Auto-Linked/C᎓/Users</name>
+			<type>2</type>
+			<locationURI>virtual:/virtual</locationURI>
+		</link>
+		<link>
+			<name>DVT Auto-Linked/F᎓/APB_UVM</name>
 			<type>2</type>
 			<locationURI>virtual:/virtual</locationURI>
 		</link>
@@ -36,7 +46,17 @@
 			<locationURI>virtual:/virtual</locationURI>
 		</link>
 		<link>
+			<name>DVT Auto-Linked/F᎓/APB_UVM/UVM</name>
+			<type>2</type>
+			<locationURI>virtual:/virtual</locationURI>
+		</link>
+		<link>
 			<name>DVT Auto-Linked/C᎓/Users/anton/dvt_eclipse</name>
+			<type>2</type>
+			<locationURI>virtual:/virtual</locationURI>
+		</link>
+		<link>
+			<name>DVT Auto-Linked/F᎓/APB_UVM/UVM/test</name>
 			<type>2</type>
 			<locationURI>virtual:/virtual</locationURI>
 		</link>
@@ -44,6 +64,11 @@
 			<name>DVT Auto-Linked/C᎓/Users/anton/dvt_eclipse/predefined_projects</name>
 			<type>2</type>
 			<locationURI>virtual:/virtual</locationURI>
+		</link>
+		<link>
+			<name>DVT Auto-Linked/F᎓/APB_UVM/UVM/test/APB_colors.svh</name>
+			<type>1</type>
+			<location>F:/APB_UVM/UVM/test/APB_colors.svh</location>
 		</link>
 		<link>
 			<name>DVT Auto-Linked/C᎓/Users/anton/dvt_eclipse/predefined_projects/libs</name>

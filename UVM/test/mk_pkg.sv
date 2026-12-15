@@ -1,6 +1,11 @@
 package mk_pkg;
 	import uvm_pkg::*;
+
+	`define UVM_REPORT_DISABLE_FILE
+	`define UVM_REPORT_DISABLE_LINE
+	// needed to recognize `uvm_info `uvm_error etc
 	`include "uvm_macros.svh"
+	`include "APB_colors.svh"
 
 	// Include the APB_transfer.sv file
 	`include "APB_transfer.sv"
@@ -22,6 +27,6 @@ package mk_pkg;
 	`include "APB_reference_model.sv"
 	`include "APB_env.sv"
 	`include "APB_tst.sv"
-	
+
 
 endpackage : mk_pkg

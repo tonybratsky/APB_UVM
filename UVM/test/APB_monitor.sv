@@ -38,7 +38,7 @@ class apb_monitor extends uvm_monitor;
 
 		forever begin
 
-			@(posedge vif.pclk);
+			@(vif.mon_cb);
 
 			// Ignore reset
 			if (!vif.prstn)

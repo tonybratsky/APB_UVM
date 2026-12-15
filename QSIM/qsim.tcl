@@ -4,6 +4,15 @@
 # run complile command (aliase)
 #	QuestaSim> c_all
 
+#Start sim in Windows 
+# cd F:\APB_UVM\QSIM
+# & "C:\questasim64_2021.1\win64\vsim.exe" -c -do "source qsim.tcl"
+#
+#run tcl comands
+#
+#
+#
+
 set prjPath   "F:/APB_UVM"
 set uvmPath   "${prjPath}/UVM"
 set dutPath   "${prjPath}/DUT"

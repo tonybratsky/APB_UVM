@@ -1,0 +1,416 @@
+# source qsim.tcl
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 23:08:23 on Dec 14,2026
+# vlog -O0 -incr -mfcu -sv "+incdir+F:/APB_UVM/UVM" "+incdir+F:/APB_UVM/DUT" F:/APB_UVM/DUT/apb_pkg.sv 
+# -- Skipping package apb_pkg
+# 
+# Top level modules:
+# 	--none--
+# End time: 23:08:23 on Dec 14,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 23:08:23 on Dec 14,2026
+# vlog -O0 -incr -mfcu -sv "+incdir+F:/APB_UVM/UVM" "+incdir+F:/APB_UVM/DUT" F:/APB_UVM/DUT/apb_csr.sv 
+# -- Skipping module apb_csr
+# 
+# Top level modules:
+# 	apb_csr
+# End time: 23:08:24 on Dec 14,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 23:08:24 on Dec 14,2026
+# vlog -O0 -incr -mfcu -sv "+incdir+F:/APB_UVM/UVM" "+incdir+F:/APB_UVM/UVM/test" F:/APB_UVM/UVM/test/mk_pkg.sv 
+# ** Note: (vlog-2286) F:/APB_UVM/UVM/test/mk_pkg.sv(7): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+# -- Compiling package mk_pkg
+# 
+# Top level modules:
+# 	--none--
+# End time: 23:08:24 on Dec 14,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 23:08:24 on Dec 14,2026
+# vlog -O0 -incr -mfcu -sv "+incdir+F:/APB_UVM/UVM" "+incdir+F:/APB_UVM/UVM/test" F:/APB_UVM/UVM/test/sync.sv 
+# -- Skipping module sync
+# 
+# Top level modules:
+# 	sync
+# End time: 23:08:24 on Dec 14,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 23:08:24 on Dec 14,2026
+# vlog -O0 -incr -mfcu -sv "+incdir+F:/APB_UVM/UVM" "+incdir+F:/APB_UVM/UVM/test" F:/APB_UVM/UVM/test/APB_protocol_checker.sv 
+# -- Skipping module apb_protocol_checker
+# 
+# Top level modules:
+# 	apb_protocol_checker
+# End time: 23:08:24 on Dec 14,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 23:08:24 on Dec 14,2026
+# vlog -O0 -incr -mfcu -sv "+incdir+F:/APB_UVM/UVM" "+incdir+F:/APB_UVM/UVM/test" F:/APB_UVM/UVM/test/APB_IF.sv 
+# -- Skipping interface apb_csr_interface
+# 
+# Top level modules:
+# 	--none--
+# End time: 23:08:24 on Dec 14,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 23:08:24 on Dec 14,2026
+# vlog -O0 -incr -mfcu -sv "+incdir+F:/APB_UVM/UVM" "+incdir+F:/APB_UVM/UVM/test" F:/APB_UVM/UVM/test/APB_TOP.sv 
+# ** Warning: F:/APB_UVM/UVM/test/APB_TOP.sv(1): (vlog-2283) Extra semicolon in $unit (global) scope.
+# ** Note: (vlog-2286) F:/APB_UVM/UVM/test/APB_TOP.sv(4): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+# -- Skipping module top
+# -- Compiling package APB_TOP_sv_unit
+# -- Compiling module top
+# 
+# Top level modules:
+# 	top
+# End time: 23:08:24 on Dec 14,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 1
+# vsim -voptargs="+acc" top "+UVM_TESTNAME=apb_tst" 
+# Start time: 23:08:26 on Dec 14,2026
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# ** Warning: (vopt-2009) At least one design unit was compiled with optimization level -O0 or -O1.
+# Use vdir -l command to find such design units.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# //  Questa Sim-64
+# //  Version 2021.1 win64 Jan 19 2021
+# //
+# //  Copyright 1991-2021 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  QuestaSim and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# Loading sv_std.std
+# Loading work.apb_csr_interface(fast)
+# Loading mtiUvm.uvm_pkg(fast)
+# Loading work.mk_pkg(fast)
+# Loading work.APB_TOP_sv_unit(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading work.top(fast)
+# Loading work.sync(fast)
+# Loading work.apb_csr_interface(fast__2)
+# Loading work.apb_protocol_checker(fast)
+# Loading work.apb_pkg(fast)
+# Loading work.apb_csr(fast)
+# ** Warning: (vsim-3015) [PCDPC] - Port size (1) does not match connection size (32) for port 'loop_back'. The port definition is at: F:/APB_UVM/DUT/apb_csr.sv(15).
+#    Time: 0 ps  Iteration: 0  Instance: /top/dut File: F:/APB_UVM/UVM/test/APB_TOP.sv Line: 21
+# Loading C:/questasim64_2021.1/uvm-1.1d\win64\uvm_dpi.dll
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# APB_BYTE_ADDRESS_WIDTH 6, Number of Registers 16, Control MSB          14 (480 bits), Status MSB          15 (512 bits)
+# UVM_INFO @ 0: reporter [RNTST] Running test apb_tst...
+# UVM_INFO @ 0: uvm_test_top [CFG_PHASE] Add sequences to library
+# UVM_INFO @ 0: reporter [UVMTOP] UVM testbench topology:
+# -------------------------------------------------------------------------
+# Name                       Type                               Size  Value
+# -------------------------------------------------------------------------
+# uvm_test_top               apb_tst                            -     @519 
+#   m_env                    apb_env                            -     @530 
+#     m_agent                apb_agent                          -     @545 
+#       drv_ap               uvm_analysis_port                  -     @682 
+#       m_driver             apb_driver                         -     @690 
+#         apb_a_port         uvm_analysis_port                  -     @829 
+#         rsp_port           uvm_analysis_port                  -     @705 
+#         seq_item_port      uvm_seq_item_pull_port             -     @697 
+#       m_monitor            apb_monitor                        -     @822 
+#         m_analysis_port    uvm_analysis_port                  -     @838 
+#       m_sequencer          apb_seqr                           -     @713 
+#         rsp_export         uvm_analysis_export                -     @720 
+#         seq_item_export    uvm_seq_item_pull_imp              -     @814 
+#         arbitration_queue  array                              0     -    
+#         lock_queue         array                              0     -    
+#         num_last_reqs      integral                           32    'd1  
+#         num_last_rsps      integral                           32    'd1  
+#       mon_ap               uvm_analysis_port                  -     @674 
+#     m_coverage             apb_coverage                       -     @559 
+#       analysis_imp         uvm_analysis_imp                   -     @566 
+#     m_reference_model      apb_reference_model                -     @574 
+#       analysis_imp         uvm_analysis_imp                   -     @581 
+#       exp_ap               uvm_analysis_port                  -     @589 
+#     m_reg_predictor        uvm_reg_predictor #(apb_transfer)  -     @650 
+#       bus_in               uvm_analysis_imp                   -     @657 
+#       reg_ap               uvm_analysis_port                  -     @665 
+#     m_scoreboard           apb_scoreboard                     -     @552 
+#       drv_imp              uvm_analysis_imp_drv               -     @852 
+#       mon_imp              uvm_analysis_imp_mon               -     @860 
+# -------------------------------------------------------------------------
+# 
+# UVM_INFO @ 0: uvm_test_top [APB_TEST] Executing 5 sequences
+# UVM_INFO @ 0: uvm_test_top.m_env.m_agent.m_monitor [m_monitor] Inside MONITOR
+# UVM_INFO verilog_src/uvm-1.1d/src/seq/uvm_sequence_library.svh(660) @ 0: uvm_test_top.m_env.m_agent.m_sequencer@@m_seq_lib [SEQLIB/START] Starting sequence library apb_seq_lib in unknown phase: 5 iterations in mode UVM_SEQ_LIB_RANDC
+# ** Error: APB: Unknown write signals
+#    Time: 95 ns Started: 95 ns  Scope: top.u_apb_protocol_checker.a_write_signals_known File: F:/APB_UVM/UVM/test/APB_protocol_checker.sv Line: 92
+# UVM_INFO @ 105000: uvm_test_top.m_env.m_agent.m_driver [APB_DRIVER] APB transfer completed addr=00000000 data=00000000
+# UVM_INFO @ 105000: uvm_test_top.m_env.m_scoreboard [SCB] [32mPASS Transaction matched![0m
+# UVM_INFO @ 105000: uvm_test_top.m_env.m_agent.m_sequencer@@m_seq_lib.apb_seq_inc:1 [APB] Write addr=00000000 data=00000000
+# ** Error: APB: Unknown write signals
+#    Time: 105 ns Started: 105 ns  Scope: top.u_apb_protocol_checker.a_write_signals_known File: F:/APB_UVM/UVM/test/APB_protocol_checker.sv Line: 92
+# ** Error: APB: Unknown write signals
+#    Time: 125 ns Started: 125 ns  Scope: top.u_apb_protocol_checker.a_write_signals_known File: F:/APB_UVM/UVM/test/APB_protocol_checker.sv Line: 92
+# UVM_INFO @ 135000: uvm_test_top.m_env.m_agent.m_driver [APB_DRIVER] APB transfer completed addr=00000004 data=01010101
+# UVM_INFO @ 135000: uvm_test_top.m_env.m_scoreboard [SCB] [32mPASS Transaction matched![0m
+# UVM_INFO @ 135000: uvm_test_top.m_env.m_agent.m_sequencer@@m_seq_lib.apb_seq_inc:1 [APB] Write addr=00000004 data=01010101
+# ** Error: APB: Unknown write signals
+#    Time: 135 ns Started: 135 ns  Scope: top.u_apb_protocol_checker.a_write_signals_known File: F:/APB_UVM/UVM/test/APB_protocol_checker.sv Line: 92
+# ** Error: APB: Unknown write signals
+#    Time: 155 ns Started: 155 ns  Scope: top.u_apb_protocol_checker.a_write_signals_known File: F:/APB_UVM/UVM/test/APB_protocol_checker.sv Line: 92
+# UVM_INFO @ 165000: uvm_test_top.m_env.m_agent.m_driver [APB_DRIVER] APB transfer completed addr=00000008 data=02020202
+# UVM_INFO @ 165000: uvm_test_top.m_env.m_scoreboard [SCB] [32mPASS Transaction matched![0m
+# UVM_INFO @ 165000: uvm_test_top.m_env.m_agent.m_sequencer@@m_seq_lib.apb_seq_inc:1 [APB] Write addr=00000008 data=02020202
+# ** Error: APB: Unknown write signals
+#    Time: 165 ns Started: 165 ns  Scope: top.u_apb_protocol_checker.a_write_signals_known File: F:/APB_UVM/UVM/test/APB_protocol_checker.sv Line: 92
+# ** Error: APB: Unknown write signals
+#    Time: 185 ns Started: 185 ns  Scope: top.u_apb_protocol_checker.a_write_signals_known File: F:/APB_UVM/UVM/test/APB_protocol_checker.sv Line: 92
+# UVM_INFO @ 195000: uvm_test_top.m_env.m_agent.m_driver [APB_DRIVER] APB transfer completed addr=0000000c data=03030303
+# UVM_INFO @ 195000: uvm_test_top.m_env.m_scoreboard [SCB] [32mPASS Transaction matched![0m
+# UVM_INFO @ 195000: uvm_test_top.m_env.m_agent.m_sequencer@@m_seq_lib.apb_seq_inc:1 [APB] Write addr=0000000c data=03030303
+# ** Error: APB: Unknown write signals
+#    Time: 195 ns Started: 195 ns  Scope: top.u_apb_protocol_checker.a_write_signals_known File: F:/APB_UVM/UVM/test/APB_protocol_checker.sv Line: 92
+# ** Error: APB: Write strobes active during read
+#    Time: 215 ns Started: 215 ns  Scope: top.u_apb_protocol_checker.a_read_strobes File: F:/APB_UVM/UVM/test/APB_protocol_checker.sv Line: 74
+# UVM_INFO @ 225000: uvm_test_top.m_env.m_agent.m_driver [APB_DRIVER] APB transfer completed addr=00000000 data=00000000
+# UVM_INFO @ 225000: uvm_test_top.m_env.m_scoreboard [SCB] [32mPASS Transaction matched![0m
+# UVM_INFO @ 225000: uvm_test_top.m_env.m_agent.m_sequencer@@m_seq_lib.apb_seq_inc:1 [APB] Read addr=00000000 data=00000000
+# ** Error: APB: Write strobes active during read
+#    Time: 225 ns Started: 225 ns  Scope: top.u_apb_protocol_checker.a_read_strobes File: F:/APB_UVM/UVM/test/APB_protocol_checker.sv Line: 74
+# ** Error: APB: Write strobes active during read
+#    Time: 245 ns Started: 245 ns  Scope: top.u_apb_protocol_checker.a_read_strobes File: F:/APB_UVM/UVM/test/APB_protocol_checker.sv Line: 74
+# UVM_INFO @ 255000: uvm_test_top.m_env.m_agent.m_driver [APB_DRIVER] APB transfer completed addr=00000004 data=01010101
+# UVM_INFO @ 255000: uvm_test_top.m_env.m_scoreboard [SCB] [32mPASS Transaction matched![0m
+# UVM_INFO @ 255000: uvm_test_top.m_env.m_agent.m_sequencer@@m_seq_lib.apb_seq_inc:1 [APB] Read addr=00000004 data=00000000
+# ** Error: APB: Write strobes active during read
+#    Time: 255 ns Started: 255 ns  Scope: top.u_apb_protocol_checker.a_read_strobes File: F:/APB_UVM/UVM/test/APB_protocol_checker.sv Line: 74
+# ** Error: APB: Write strobes active during read
+#    Time: 275 ns Started: 275 ns  Scope: top.u_apb_protocol_checker.a_read_strobes File: F:/APB_UVM/UVM/test/APB_protocol_checker.sv Line: 74
+# UVM_INFO @ 285000: uvm_test_top.m_env.m_agent.m_driver [APB_DRIVER] APB transfer completed addr=00000008 data=02020202
+# UVM_INFO @ 285000: uvm_test_top.m_env.m_scoreboard [SCB] [32mPASS Transaction matched![0m
+# UVM_INFO @ 285000: uvm_test_top.m_env.m_agent.m_sequencer@@m_seq_lib.apb_seq_inc:1 [APB] Read addr=00000008 data=00000000
+# ** Error: APB: Write strobes active during read
+#    Time: 285 ns Started: 285 ns  Scope: top.u_apb_protocol_checker.a_read_strobes File: F:/APB_UVM/UVM/test/APB_protocol_checker.sv Line: 74
+# ** Error: APB: Write strobes active during read
+#    Time: 305 ns Started: 305 ns  Scope: top.u_apb_protocol_checker.a_read_strobes File: F:/APB_UVM/UVM/test/APB_protocol_checker.sv Line: 74
+# UVM_INFO @ 315000: uvm_test_top.m_env.m_agent.m_driver [APB_DRIVER] APB transfer completed addr=0000000c data=03030303
+# UVM_INFO @ 315000: uvm_test_top.m_env.m_scoreboard [SCB] [32mPASS Transaction matched![0m
+# UVM_INFO @ 315000: uvm_test_top.m_env.m_agent.m_sequencer@@m_seq_lib.apb_seq_inc:1 [APB] Read addr=0000000c data=00000000
+# ** Error: APB: Write strobes active during read
+#    Time: 315 ns Started: 315 ns  Scope: top.u_apb_protocol_checker.a_read_strobes File: F:/APB_UVM/UVM/test/APB_protocol_checker.sv Line: 74
+# ** Error: APB: Unknown write signals
+#    Time: 335 ns Started: 335 ns  Scope: top.u_apb_protocol_checker.a_write_signals_known File: F:/APB_UVM/UVM/test/APB_protocol_checker.sv Line: 92
+# UVM_INFO @ 345000: uvm_test_top.m_env.m_agent.m_driver [APB_DRIVER] APB transfer completed addr=00000000 data=2c7d36f1
+# UVM_INFO @ 345000: uvm_test_top.m_env.m_scoreboard [SCB] [32mPASS Transaction matched![0m
+# UVM_ERROR @ 345000: uvm_test_top.m_env.m_agent.m_sequencer@@m_seq_lib.apb_seq_error:2 [APB_ERROR] Expected PSLVERR at address 00000000
+# ** Error: APB: Unknown write signals
+#    Time: 345 ns Started: 345 ns  Scope: top.u_apb_protocol_checker.a_write_signals_known File: F:/APB_UVM/UVM/test/APB_protocol_checker.sv Line: 92
+# ** Error: APB: Write strobes active during read
+#    Time: 365 ns Started: 365 ns  Scope: top.u_apb_protocol_checker.a_read_strobes File: F:/APB_UVM/UVM/test/APB_protocol_checker.sv Line: 74
+# UVM_INFO @ 375000: uvm_test_top.m_env.m_agent.m_driver [APB_DRIVER] APB transfer completed addr=00000004 data=01010101
+# UVM_INFO @ 375000: uvm_test_top.m_env.m_scoreboard [SCB] [32mPASS Transaction matched![0m
+# UVM_ERROR @ 375000: uvm_test_top.m_env.m_agent.m_sequencer@@m_seq_lib.apb_seq_error:2 [APB_ERROR] Expected PSLVERR at address 00000004
+# ** Error: APB: Write strobes active during read
+#    Time: 375 ns Started: 375 ns  Scope: top.u_apb_protocol_checker.a_read_strobes File: F:/APB_UVM/UVM/test/APB_protocol_checker.sv Line: 74
+# ** Error: APB: Unknown write signals
+#    Time: 395 ns Started: 395 ns  Scope: top.u_apb_protocol_checker.a_write_signals_known File: F:/APB_UVM/UVM/test/APB_protocol_checker.sv Line: 92
+# UVM_INFO @ 405000: uvm_test_top.m_env.m_agent.m_driver [APB_DRIVER] APB transfer completed addr=00000008 data=55007e53
+# UVM_INFO @ 405000: uvm_test_top.m_env.m_scoreboard [SCB] [32mPASS Transaction matched![0m
+# UVM_ERROR @ 405000: uvm_test_top.m_env.m_agent.m_sequencer@@m_seq_lib.apb_seq_error:2 [APB_ERROR] Expected PSLVERR at address 00000008
+# ** Error: APB: Unknown write signals
+#    Time: 405 ns Started: 405 ns  Scope: top.u_apb_protocol_checker.a_write_signals_known File: F:/APB_UVM/UVM/test/APB_protocol_checker.sv Line: 92
+# ** Error: APB: Write strobes active during read
+#    Time: 425 ns Started: 425 ns  Scope: top.u_apb_protocol_checker.a_read_strobes File: F:/APB_UVM/UVM/test/APB_protocol_checker.sv Line: 74
+# UVM_INFO @ 435000: uvm_test_top.m_env.m_agent.m_driver [APB_DRIVER] APB transfer completed addr=0000000c data=03030303
+# UVM_INFO @ 435000: uvm_test_top.m_env.m_scoreboard [SCB] [32mPASS Transaction matched![0m
+# UVM_ERROR @ 435000: uvm_test_top.m_env.m_agent.m_sequencer@@m_seq_lib.apb_seq_error:2 [APB_ERROR] Expected PSLVERR at address 0000000c
+# ** Error: APB: Write strobes active during read
+#    Time: 435 ns Started: 435 ns  Scope: top.u_apb_protocol_checker.a_read_strobes File: F:/APB_UVM/UVM/test/APB_protocol_checker.sv Line: 74
+# ** Error: APB: Unknown write signals
+#    Time: 455 ns Started: 455 ns  Scope: top.u_apb_protocol_checker.a_write_signals_known File: F:/APB_UVM/UVM/test/APB_protocol_checker.sv Line: 92
+# UVM_INFO @ 465000: uvm_test_top.m_env.m_agent.m_driver [APB_DRIVER] APB transfer completed addr=00000010 data=6071b091
+# UVM_INFO @ 465000: uvm_test_top.m_env.m_scoreboard [SCB] [32mPASS Transaction matched![0m
+# UVM_ERROR @ 465000: uvm_test_top.m_env.m_agent.m_sequencer@@m_seq_lib.apb_seq_error:2 [APB_ERROR] Expected PSLVERR at address 00000010
+# ** Error: APB: Unknown write signals
+#    Time: 465 ns Started: 465 ns  Scope: top.u_apb_protocol_checker.a_write_signals_known File: F:/APB_UVM/UVM/test/APB_protocol_checker.sv Line: 92
+# ** Error: APB: Write strobes active during read
+#    Time: 485 ns Started: 485 ns  Scope: top.u_apb_protocol_checker.a_read_strobes File: F:/APB_UVM/UVM/test/APB_protocol_checker.sv Line: 74
+# UVM_INFO @ 495000: uvm_test_top.m_env.m_agent.m_driver [APB_DRIVER] APB transfer completed addr=00000014 data=00000000
+# UVM_INFO @ 495000: uvm_test_top.m_env.m_scoreboard [SCB] [32mPASS Transaction matched![0m
+# UVM_ERROR @ 495000: uvm_test_top.m_env.m_agent.m_sequencer@@m_seq_lib.apb_seq_error:2 [APB_ERROR] Expected PSLVERR at address 00000014
+# ** Error: APB: Write strobes active during read
+#    Time: 495 ns Started: 495 ns  Scope: top.u_apb_protocol_checker.a_read_strobes File: F:/APB_UVM/UVM/test/APB_protocol_checker.sv Line: 74
+# ** Error: APB: Unknown write signals
+#    Time: 515 ns Started: 515 ns  Scope: top.u_apb_protocol_checker.a_write_signals_known File: F:/APB_UVM/UVM/test/APB_protocol_checker.sv Line: 92
+# UVM_INFO @ 525000: uvm_test_top.m_env.m_agent.m_driver [APB_DRIVER] APB transfer completed addr=00000018 data=cc61fcbd
+# UVM_INFO @ 525000: uvm_test_top.m_env.m_scoreboard [SCB] [32mPASS Transaction matched![0m
+# UVM_ERROR @ 525000: uvm_test_top.m_env.m_agent.m_sequencer@@m_seq_lib.apb_seq_error:2 [APB_ERROR] Expected PSLVERR at address 00000018
+# ** Error: APB: Unknown write signals
+#    Time: 525 ns Started: 525 ns  Scope: top.u_apb_protocol_checker.a_write_signals_known File: F:/APB_UVM/UVM/test/APB_protocol_checker.sv Line: 92
+# ** Error: APB: Write strobes active during read
+#    Time: 545 ns Started: 545 ns  Scope: top.u_apb_protocol_checker.a_read_strobes File: F:/APB_UVM/UVM/test/APB_protocol_checker.sv Line: 74
+# UVM_INFO @ 555000: uvm_test_top.m_env.m_agent.m_driver [APB_DRIVER] APB transfer completed addr=0000001c data=00000000
+# UVM_INFO @ 555000: uvm_test_top.m_env.m_scoreboard [SCB] [32mPASS Transaction matched![0m
+# UVM_ERROR @ 555000: uvm_test_top.m_env.m_agent.m_sequencer@@m_seq_lib.apb_seq_error:2 [APB_ERROR] Expected PSLVERR at address 0000001c
+# ** Error: APB: Write strobes active during read
+#    Time: 555 ns Started: 555 ns  Scope: top.u_apb_protocol_checker.a_read_strobes File: F:/APB_UVM/UVM/test/APB_protocol_checker.sv Line: 74
+# ** Error: APB: Unknown write signals
+#    Time: 575 ns Started: 575 ns  Scope: top.u_apb_protocol_checker.a_write_signals_known File: F:/APB_UVM/UVM/test/APB_protocol_checker.sv Line: 92
+# UVM_INFO @ 585000: uvm_test_top.m_env.m_agent.m_driver [APB_DRIVER] APB transfer completed addr=00000000 data=cbd89463
+# UVM_INFO @ 585000: uvm_test_top.m_env.m_scoreboard [SCB] [32mPASS Transaction matched![0m
+# UVM_INFO @ 585000: uvm_test_top.m_env.m_agent.m_sequencer@@m_seq_lib.apb_seq_boundary:3 [APB_BOUNDARY] Access accepted: address=00000000
+# ** Error: APB: Unknown write signals
+#    Time: 585 ns Started: 585 ns  Scope: top.u_apb_protocol_checker.a_write_signals_known File: F:/APB_UVM/UVM/test/APB_protocol_checker.sv Line: 92
+# ** Error: APB: Unknown write signals
+#    Time: 605 ns Started: 605 ns  Scope: top.u_apb_protocol_checker.a_write_signals_known File: F:/APB_UVM/UVM/test/APB_protocol_checker.sv Line: 92
+# UVM_INFO @ 615000: uvm_test_top.m_env.m_agent.m_driver [APB_DRIVER] APB transfer completed addr=00000004 data=a080a9d4
+# UVM_INFO @ 615000: uvm_test_top.m_env.m_scoreboard [SCB] [32mPASS Transaction matched![0m
+# UVM_INFO @ 615000: uvm_test_top.m_env.m_agent.m_sequencer@@m_seq_lib.apb_seq_boundary:3 [APB_BOUNDARY] Access accepted: address=00000004
+# ** Error: APB: Unknown write signals
+#    Time: 615 ns Started: 615 ns  Scope: top.u_apb_protocol_checker.a_write_signals_known File: F:/APB_UVM/UVM/test/APB_protocol_checker.sv Line: 92
+# ** Error: APB: Unknown write signals
+#    Time: 635 ns Started: 635 ns  Scope: top.u_apb_protocol_checker.a_write_signals_known File: F:/APB_UVM/UVM/test/APB_protocol_checker.sv Line: 92
+# UVM_INFO @ 645000: uvm_test_top.m_env.m_agent.m_driver [APB_DRIVER] APB transfer completed addr=00000038 data=9531fbd7
+# UVM_INFO @ 645000: uvm_test_top.m_env.m_scoreboard [SCB] [32mPASS Transaction matched![0m
+# UVM_INFO @ 645000: uvm_test_top.m_env.m_agent.m_sequencer@@m_seq_lib.apb_seq_boundary:3 [APB_BOUNDARY] Access accepted: address=00000038
+# ** Error: APB: Unknown write signals
+#    Time: 645 ns Started: 645 ns  Scope: top.u_apb_protocol_checker.a_write_signals_known File: F:/APB_UVM/UVM/test/APB_protocol_checker.sv Line: 92
+# ** Error: APB: Unknown write signals
+#    Time: 665 ns Started: 665 ns  Scope: top.u_apb_protocol_checker.a_write_signals_known File: F:/APB_UVM/UVM/test/APB_protocol_checker.sv Line: 92
+# UVM_INFO @ 675000: uvm_test_top.m_env.m_agent.m_driver [APB_DRIVER] APB transfer completed addr=0000003c data=b4575ed4
+# UVM_INFO @ 675000: uvm_test_top.m_env.m_scoreboard [SCB] [32mPASS Transaction matched![0m
+# UVM_INFO @ 675000: uvm_test_top.m_env.m_agent.m_sequencer@@m_seq_lib.apb_seq_boundary:3 [APB_BOUNDARY] Access accepted: address=0000003c
+# ** Error: APB: Unknown write signals
+#    Time: 675 ns Started: 675 ns  Scope: top.u_apb_protocol_checker.a_write_signals_known File: F:/APB_UVM/UVM/test/APB_protocol_checker.sv Line: 92
+# ** Error: APB: Unknown write signals
+#    Time: 695 ns Started: 695 ns  Scope: top.u_apb_protocol_checker.a_write_signals_known File: F:/APB_UVM/UVM/test/APB_protocol_checker.sv Line: 92
+# UVM_INFO @ 705000: uvm_test_top.m_env.m_agent.m_driver [APB_DRIVER] APB transfer completed addr=00000000 data=b17e60b2
+# UVM_INFO @ 705000: uvm_test_top.m_env.m_scoreboard [SCB] [32mPASS Transaction matched![0m
+# UVM_INFO @ 705000: uvm_test_top.m_env.m_agent.m_sequencer@@m_seq_lib.apb_seq_boundary:3 [APB_BOUNDARY] Access accepted: address=00000000
+# ** Error: APB: Unknown write signals
+#    Time: 705 ns Started: 705 ns  Scope: top.u_apb_protocol_checker.a_write_signals_known File: F:/APB_UVM/UVM/test/APB_protocol_checker.sv Line: 92
+# ** Error: APB: Unknown write signals
+#    Time: 725 ns Started: 725 ns  Scope: top.u_apb_protocol_checker.a_write_signals_known File: F:/APB_UVM/UVM/test/APB_protocol_checker.sv Line: 92
+# UVM_INFO @ 735000: uvm_test_top.m_env.m_agent.m_driver [APB_DRIVER] APB transfer completed addr=00000004 data=a216fb23
+# UVM_INFO @ 735000: uvm_test_top.m_env.m_scoreboard [SCB] [32mPASS Transaction matched![0m
+# UVM_INFO @ 735000: uvm_test_top.m_env.m_agent.m_sequencer@@m_seq_lib.apb_seq_boundary:3 [APB_BOUNDARY] Access accepted: address=00000004
+# ** Error: APB: Unknown write signals
+#    Time: 735 ns Started: 735 ns  Scope: top.u_apb_protocol_checker.a_write_signals_known File: F:/APB_UVM/UVM/test/APB_protocol_checker.sv Line: 92
+# ** Error: APB: Unknown write signals
+#    Time: 755 ns Started: 755 ns  Scope: top.u_apb_protocol_checker.a_write_signals_known File: F:/APB_UVM/UVM/test/APB_protocol_checker.sv Line: 92
+# UVM_INFO @ 765000: uvm_test_top.m_env.m_agent.m_driver [APB_DRIVER] APB transfer completed addr=00000001 data=8f9cf2ef
+# UVM_INFO @ 765000: uvm_test_top.m_env.m_scoreboard [SCB] [32mPASS Transaction matched![0m
+# UVM_INFO @ 765000: uvm_test_top.m_env.m_agent.m_sequencer@@m_seq_lib.apb_seq_boundary:3 [APB_BOUNDARY] Access accepted: address=00000001
+# ** Error: APB: Unknown write signals
+#    Time: 765 ns Started: 765 ns  Scope: top.u_apb_protocol_checker.a_write_signals_known File: F:/APB_UVM/UVM/test/APB_protocol_checker.sv Line: 92
+# ** Error: APB: Unknown write signals
+#    Time: 785 ns Started: 785 ns  Scope: top.u_apb_protocol_checker.a_write_signals_known File: F:/APB_UVM/UVM/test/APB_protocol_checker.sv Line: 92
+# UVM_INFO @ 795000: uvm_test_top.m_env.m_agent.m_driver [APB_DRIVER] APB transfer completed addr=00000002 data=6468fad2
+# UVM_INFO @ 795000: uvm_test_top.m_env.m_scoreboard [SCB] [32mPASS Transaction matched![0m
+# UVM_INFO @ 795000: uvm_test_top.m_env.m_agent.m_sequencer@@m_seq_lib.apb_seq_boundary:3 [APB_BOUNDARY] Access accepted: address=00000002
+# ** Error: APB: Unknown write signals
+#    Time: 795 ns Started: 795 ns  Scope: top.u_apb_protocol_checker.a_write_signals_known File: F:/APB_UVM/UVM/test/APB_protocol_checker.sv Line: 92
+# ** Error: APB: Unknown write signals
+#    Time: 815 ns Started: 815 ns  Scope: top.u_apb_protocol_checker.a_write_signals_known File: F:/APB_UVM/UVM/test/APB_protocol_checker.sv Line: 92
+# UVM_INFO @ 825000: uvm_test_top.m_env.m_agent.m_driver [APB_DRIVER] APB transfer completed addr=0000002c data=12153524
+# UVM_INFO @ 825000: uvm_test_top.m_env.m_scoreboard [SCB] [32mPASS Transaction matched![0m
+# UVM_INFO @ 825000: uvm_test_top.m_env.m_agent.m_sequencer@@m_seq_lib.apb_seq_out:4 [APB] Write addr=0000002c data=12153524
+# ** Error: APB: Unknown write signals
+#    Time: 825 ns Started: 825 ns  Scope: top.u_apb_protocol_checker.a_write_signals_known File: F:/APB_UVM/UVM/test/APB_protocol_checker.sv Line: 92
+# ** Error: APB: Unknown write signals
+#    Time: 845 ns Started: 845 ns  Scope: top.u_apb_protocol_checker.a_write_signals_known File: F:/APB_UVM/UVM/test/APB_protocol_checker.sv Line: 92
+# UVM_INFO @ 855000: uvm_test_top.m_env.m_agent.m_driver [APB_DRIVER] APB transfer completed addr=00000028 data=c0895e81
+# UVM_INFO @ 855000: uvm_test_top.m_env.m_scoreboard [SCB] [32mPASS Transaction matched![0m
+# UVM_INFO @ 855000: uvm_test_top.m_env.m_agent.m_sequencer@@m_seq_lib.apb_seq_out:4 [APB] Write addr=00000028 data=c0895e81
+# ** Error: APB: Unknown write signals
+#    Time: 855 ns Started: 855 ns  Scope: top.u_apb_protocol_checker.a_write_signals_known File: F:/APB_UVM/UVM/test/APB_protocol_checker.sv Line: 92
+# ** Error: APB: Unknown write signals
+#    Time: 875 ns Started: 875 ns  Scope: top.u_apb_protocol_checker.a_write_signals_known File: F:/APB_UVM/UVM/test/APB_protocol_checker.sv Line: 92
+# UVM_INFO @ 885000: uvm_test_top.m_env.m_agent.m_driver [APB_DRIVER] APB transfer completed addr=00000024 data=8484d609
+# UVM_INFO @ 885000: uvm_test_top.m_env.m_scoreboard [SCB] [32mPASS Transaction matched![0m
+# UVM_INFO @ 885000: uvm_test_top.m_env.m_agent.m_sequencer@@m_seq_lib.apb_seq_out:4 [APB] Write addr=00000024 data=8484d609
+# ** Error: APB: Unknown write signals
+#    Time: 885 ns Started: 885 ns  Scope: top.u_apb_protocol_checker.a_write_signals_known File: F:/APB_UVM/UVM/test/APB_protocol_checker.sv Line: 92
+# ** Error: APB: Unknown write signals
+#    Time: 905 ns Started: 905 ns  Scope: top.u_apb_protocol_checker.a_write_signals_known File: F:/APB_UVM/UVM/test/APB_protocol_checker.sv Line: 92
+# UVM_INFO @ 915000: uvm_test_top.m_env.m_agent.m_driver [APB_DRIVER] APB transfer completed addr=00000020 data=b1f05663
+# UVM_INFO @ 915000: uvm_test_top.m_env.m_scoreboard [SCB] [32mPASS Transaction matched![0m
+# UVM_INFO @ 915000: uvm_test_top.m_env.m_agent.m_sequencer@@m_seq_lib.apb_seq_out:4 [APB] Write addr=00000020 data=b1f05663
+# ** Error: APB: Unknown write signals
+#    Time: 915 ns Started: 915 ns  Scope: top.u_apb_protocol_checker.a_write_signals_known File: F:/APB_UVM/UVM/test/APB_protocol_checker.sv Line: 92
+# ** Error: APB: Write strobes active during read
+#    Time: 935 ns Started: 935 ns  Scope: top.u_apb_protocol_checker.a_read_strobes File: F:/APB_UVM/UVM/test/APB_protocol_checker.sv Line: 74
+# UVM_INFO @ 945000: uvm_test_top.m_env.m_agent.m_driver [APB_DRIVER] APB transfer completed addr=0000001c data=00000000
+# UVM_INFO @ 945000: uvm_test_top.m_env.m_scoreboard [SCB] [32mPASS Transaction matched![0m
+# UVM_INFO @ 945000: uvm_test_top.m_env.m_agent.m_sequencer@@m_seq_lib.apb_seq_out:4 [APB] Read addr=0000001c data=00000000
+# ** Error: APB: Write strobes active during read
+#    Time: 945 ns Started: 945 ns  Scope: top.u_apb_protocol_checker.a_read_strobes File: F:/APB_UVM/UVM/test/APB_protocol_checker.sv Line: 74
+# ** Error: APB: Write strobes active during read
+#    Time: 965 ns Started: 965 ns  Scope: top.u_apb_protocol_checker.a_read_strobes File: F:/APB_UVM/UVM/test/APB_protocol_checker.sv Line: 74
+# UVM_INFO @ 975000: uvm_test_top.m_env.m_agent.m_driver [APB_DRIVER] APB transfer completed addr=00000018 data=cc61fcbd
+# UVM_INFO @ 975000: uvm_test_top.m_env.m_scoreboard [SCB] [32mPASS Transaction matched![0m
+# UVM_INFO @ 975000: uvm_test_top.m_env.m_agent.m_sequencer@@m_seq_lib.apb_seq_out:4 [APB] Read addr=00000018 data=00000000
+# ** Error: APB: Write strobes active during read
+#    Time: 975 ns Started: 975 ns  Scope: top.u_apb_protocol_checker.a_read_strobes File: F:/APB_UVM/UVM/test/APB_protocol_checker.sv Line: 74
+# ** Error: APB: Write strobes active during read
+#    Time: 995 ns Started: 995 ns  Scope: top.u_apb_protocol_checker.a_read_strobes File: F:/APB_UVM/UVM/test/APB_protocol_checker.sv Line: 74
+# UVM_INFO @ 1005000: uvm_test_top.m_env.m_agent.m_driver [APB_DRIVER] APB transfer completed addr=00000014 data=00000000
+# UVM_INFO @ 1005000: uvm_test_top.m_env.m_scoreboard [SCB] [32mPASS Transaction matched![0m
+# UVM_INFO @ 1005000: uvm_test_top.m_env.m_agent.m_sequencer@@m_seq_lib.apb_seq_out:4 [APB] Read addr=00000014 data=00000000
+# ** Error: APB: Write strobes active during read
+#    Time: 1005 ns Started: 1005 ns  Scope: top.u_apb_protocol_checker.a_read_strobes File: F:/APB_UVM/UVM/test/APB_protocol_checker.sv Line: 74
+# ** Error: APB: Write strobes active during read
+#    Time: 1025 ns Started: 1025 ns  Scope: top.u_apb_protocol_checker.a_read_strobes File: F:/APB_UVM/UVM/test/APB_protocol_checker.sv Line: 74
+# UVM_INFO @ 1035000: uvm_test_top.m_env.m_agent.m_driver [APB_DRIVER] APB transfer completed addr=00000010 data=6071b091
+# UVM_INFO @ 1035000: uvm_test_top.m_env.m_scoreboard [SCB] [32mPASS Transaction matched![0m
+# UVM_INFO @ 1035000: uvm_test_top.m_env.m_agent.m_sequencer@@m_seq_lib.apb_seq_out:4 [APB] Read addr=00000010 data=00000000
+# UVM_FATAL @ 1035000: uvm_test_top.m_env.m_agent.m_sequencer@@m_seq_lib.apb_seq_reset:5 [RESET] reset_request event not configured
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :   96
+# UVM_WARNING :    0
+# UVM_ERROR :    8
+# UVM_FATAL :    1
+# ** Report counts by id
+# [APB]    16
+# [APB_BOUNDARY]     8
+# [APB_DRIVER]    32
+# [APB_ERROR]     8
+# [APB_TEST]     1
+# [CFG_PHASE]     1
+# [Questa UVM]     2
+# [RESET]     1
+# [RNTST]     1
+# [SCB]    32
+# [SEQLIB/START]     1
+# [UVMTOP]     1
+# [m_monitor]     1
+# ** Note: $finish    : C:/questasim64_2021.1/win64/../verilog_src/uvm-1.1d/src/base/uvm_report_object.svh(292)
+#    Time: 1035 ns  Iteration: 9  Region: /uvm_pkg::uvm_sequence_base::start
+# End time: 23:08:43 on Dec 14,2026, Elapsed time: 0:00:17
+# Errors: 63, Warnings: 2

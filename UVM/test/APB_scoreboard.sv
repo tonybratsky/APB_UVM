@@ -19,7 +19,7 @@ class apb_scoreboard extends uvm_scoreboard;
 	int mon_transactions = 0;
 	int passed = 0;
 	int failed = 0;
-	bit dbg ;
+	bit dbg;
 
 	function new(string name, uvm_component parent);
 		super.new(name, parent);
@@ -79,14 +79,20 @@ class apb_scoreboard extends uvm_scoreboard;
 
 			if (compare_transactions(expected, actual)) begin
 				passed++;
-
+				
+				`uvm_info("SCB", $sformatf("%sPASS Transaction matched!%s", `COLOR_GREEN, `COLOR_RESET), UVM_MEDIUM)
+				
 				if (dbg)
-					`uvm_info("SCB/PASS", $sformatf("Transaction matched!\nExpected:\n%s\nActual:\n%s", expected.sprint(), actual.sprint()), UVM_MEDIUM)
+
+					`uvm_info("SCB", $sformatf("%sPASS Transaction matched!\nExpected:\n%s\nActual:\n%s%s", `COLOR_GREEN, expected.sprint(), actual.sprint(), `COLOR_RESET), UVM_MEDIUM)
 			end
 			else begin
 				failed++;
-
-				`uvm_error("SCB/FAIL", $sformatf("Transaction mismatch!\nExpected:\n%s\nActual:\n%s", expected.sprint(), actual.sprint()))
+				
+				`uvm_error("SCB", $sformatf("%sFAIL Transaction mismatch!%s", `COLOR_RED, `COLOR_RESET))
+				
+				if (dbg)
+				`uvm_error("SCB", $sformatf("%sFAIL Transaction mismatch!\nExpected:\n%s\nActual:\n%s%s", `COLOR_RED, expected.sprint(), actual.sprint(), `COLOR_RESET))
 			end
 		end
 
